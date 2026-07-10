@@ -1,0 +1,55 @@
+{
+  "semester": "2025-2026学年 夏季学期",
+  "source": "厦门大学我的课表app截图录入",
+  "student": {
+    "college": "电子科学与技术学院（国家示范性微电子学院）",
+    "name": "程子恒",
+    "studentId": "37120242203896"
+  },
+  "courses": [
+    {
+      "day": "星期一",
+      "dayIndex": 1,
+      "period": "第4-5节",
+      "time": "按课表节次",
+      "weeks": "1-3周",
+      "title": "电子设计与工艺实训A(01)",
+      "teacher": "陈华宾",
+      "location": "新工科大楼303",
+      "type": "本科"
+    },
+    {
+      "day": "星期二",
+      "dayIndex": 2,
+      "period": "第4-5节",
+      "time": "按课表节次",
+      "weeks": "1-3周",
+      "title": "电子设计与工艺实训A(01)",
+      "teacher": "陈华宾",
+      "location": "南存钿楼C102",
+      "type": "本科"
+    },
+    {
+      "day": "星期四",
+      "dayIndex": 4,
+      "period": "第2-3节",
+      "time": "08:55-10:55",
+      "weeks": "1-3周",
+      "title": "电子设计与工艺实训A(01)",
+      "teacher": "钟金永、徐丽丽、陈华宾",
+      "location": "新工科大楼303",
+      "type": "本科"
+    },
+    {
+      "day": "星期四",
+      "dayIndex": 4,
+      "period": "第6-7节",
+      "time": "15:25-17:25",
+      "weeks": "1-3周",
+      "title": "电子设计与工艺实训A(01)",
+      "teacher": "陈华宾",
+      "location": "南存钿楼C102",
+      "type": "本科"
+    }
+  ]
+}
